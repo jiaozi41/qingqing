@@ -2,6 +2,13 @@
 
 一款轻量化、无繁杂广告的健身追踪应用，面向减脂、增肌与塑形人群。
 
+## 立即使用
+
+- 🌐 **在线版（直接打开）**：https://jiaozi41.github.io/qingqing/
+- ⬇️ **离线版（下载）**：https://raw.githubusercontent.com/jiaozi41/qingqing/main/qingqing.html
+
+下载离线版后用浏览器打开 `qingqing.html` 即可使用，数据保存在本地。
+
 ## 两个版本
 
 - **公开版（本仓库）**：去掉个人数据的空白新用户版，供所有用户在线使用与下载，带更新检查推送。
